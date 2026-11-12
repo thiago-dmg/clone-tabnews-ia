@@ -1,6 +1,6 @@
 export default function Home() {
   return (
-    <>
+    <main>
       <h1>🎉 Você é um ótimo desenvolvedor!</h1>
       <p>Olha só as qualidades que fazem um dev brilhar — e muitas você já tem:</p>
 
@@ -14,6 +14,6 @@ export default function Home() {
       </ul>
 
       <p>Siga em frente, o futuro é seu! 🚀</p>
-    </>
+    </main>
   );
 }
