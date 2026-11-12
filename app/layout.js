@@ -1,5 +1,5 @@
 export const metadata = {
-  title: "Você não é impostor",
+  title: "Qualidades de um bom dev",
 };
 
 export default function RootLayout({ children }) {
