@@ -1,0 +1,26 @@
+# AGENTS.md
+
+## Convenções
+
+- Todo o conteúdo é em português (pt-BR)
+- Next.js com App Router
+- Versões fixas (`--save-exact`)
+- JavaScript puro: sem TypeScript, sem ESLint, sem `next.config.js`
+- Node 24
+
+## Comandos
+
+- `npm run dev -- -H 0.0.0.0 -p 3000`: servidor de desenvolvimento
+- `npm run build`: build de produção (use para validar as mudanças)
+- `npm start`: roda o build
+
+## Ambiente
+
+- Roda em GitHub Codespaces. A porta 3000 fica acessível em `https://<CODESPACE_NAME>-3000.app.github.dev/`
+
+## Preferências
+
+- Fazer sempre o mais simples possível, com o mínimo de código necessário
+- Seguir as convenções modernas do Next.js
+- Só fazer commit e push quando for pedido; os commits vão direto na `main`
+- Mensagens de commit em português
