@@ -22,15 +22,3 @@ h1 {
   margin-top: 0;
   color: #e85d04;
 }
-
-ul {
-  padding: 0;
-  list-style: none;
-}
-
-li {
-  padding: 12px;
-  margin-bottom: 8px;
-  background: #fff4e6;
-  border-radius: 8px;
-}

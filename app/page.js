@@ -1,19 +1,32 @@
-export default function Home() {
+import Confete from "./confete";
+
+async function buscarTotalDeConteudos() {
+  const resposta = await fetch(
+    "https://www.tabnews.com.br/api/v1/contents?page=1&per_page=1&strategy=new",
+    { cache: "no-store" },
+  );
+  return Number(resposta.headers.get("x-pagination-total-rows"));
+}
+
+export default async function Home() {
+  const total = await buscarTotalDeConteudos();
+
   return (
     <main>
-      <h1>🎉 Você é um ótimo desenvolvedor!</h1>
-      <p>Olha só as qualidades que fazem um dev brilhar — e muitas você já tem:</p>
-
-      <ul>
-        <li>😄 É curioso e adora aprender coisas novas.</li>
-        <li>🧩 Encara problemas como quebra-cabeças divertidos.</li>
-        <li>🤝 Ajuda o time e compartilha o que sabe.</li>
-        <li>💪 Não desiste quando o bug aparece.</li>
-        <li>🌱 Melhora um pouquinho todo dia.</li>
-        <li>💬 Pergunta sem medo quando não sabe.</li>
-      </ul>
-
-      <p>Siga em frente, o futuro é seu! 🚀</p>
+      <Confete />
+      <h1>🚧 Em Construção</h1>
+      <p>
+        Estamos neste exato momento reconstruindo o TabNews, um lugar na
+        internet para quem trabalha com tecnologia e precisa consumir conteúdos
+        com valor concreto.
+      </p>
+      <p>
+        Total de conteúdos publicados no TabNews:{" "}
+        <strong>{total.toLocaleString("pt-BR")}</strong>
+      </p>
+      <p>
+        <a href="https://www.tabnews.com.br">Visite o TabNews oficial</a>
+      </p>
     </main>
   );
 }
