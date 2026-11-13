@@ -3,7 +3,7 @@ import Confete from "./confete";
 async function buscarTotalDeConteudos() {
   const resposta = await fetch(
     "https://www.tabnews.com.br/api/v1/contents?page=1&per_page=1&strategy=new",
-    { cache: "no-store" },
+    { next: { revalidate: 60 } },
   );
   return Number(resposta.headers.get("x-pagination-total-rows"));
 }
