@@ -16,6 +16,7 @@
 - `npm start`: roda o build
 - `npm run lint`: roda o ESLint
 - `npm run format`: formata o código com o Prettier
+- Hook de pre-commit (Husky + lint-staged) roda ESLint e Prettier nos arquivos em stage
 
 ## Ambiente
 
