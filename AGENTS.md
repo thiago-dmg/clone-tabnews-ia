@@ -5,7 +5,8 @@
 - Todo o conteúdo é em português (pt-BR)
 - Next.js com App Router
 - Versões fixas (`--save-exact`)
-- JavaScript puro: sem TypeScript, sem ESLint, sem `next.config.js`
+- JavaScript puro: sem TypeScript, sem `next.config.js`
+- ESLint com `eslint-config-next/core-web-vitals` (`eslint.config.mjs`)
 - Node 24
 
 ## Comandos
@@ -13,6 +14,8 @@
 - `npm run dev -- -H 0.0.0.0 -p 3000`: servidor de desenvolvimento
 - `npm run build`: build de produção (use para validar as mudanças)
 - `npm start`: roda o build
+- `npm run lint`: roda o ESLint
+- `npm run format`: formata o código com o Prettier
 
 ## Ambiente
 
