@@ -27,9 +27,6 @@ export default async function Home() {
       <p>
         <a href="https://www.tabnews.com.br">Visite o TabNews oficial</a>
       </p>
-      <p>
-        <a href="/">Voltar para o início</a>
-      </p>
     </main>
   );
 }
