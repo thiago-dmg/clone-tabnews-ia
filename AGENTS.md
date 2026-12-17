@@ -16,6 +16,7 @@
 - `npm start`: roda o build
 - `npm run lint`: roda o ESLint
 - `npm run format`: formata o código com o Prettier
+- `npm test`: sobe o banco, espera ele ficar pronto, inicia o servidor e roda os testes E2E (Vitest)
 - Hook de pre-commit (Husky + lint-staged) roda ESLint e Prettier nos arquivos em stage
 
 ## Ambiente
@@ -28,3 +29,8 @@
 - Seguir as convenções modernas do Next.js
 - Só fazer commit e push quando for pedido; os commits vão direto na `main`
 - Mensagens de commit em português
+
+## Testes
+
+- Toda rota precisa de um teste E2E em `tests/`, espelhando o caminho da rota (ex.: `tests/api/v1/status.test.js`)
+- O teste E2E acessa o servidor e o banco de verdade, sem mocks
