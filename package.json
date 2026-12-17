@@ -8,7 +8,10 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "prepare": "husky",
-    "test": "vitest run"
+    "test": "npm run services:up && npm run services:wait && concurrently -n next,vitest --hide next -k -s command-vitest \"next dev\" \"npm run test:run\"",
+    "services:up": "docker compose up -d",
+    "services:wait": "until docker compose exec database pg_isready -h localhost -q; do sleep 1; done",
+    "test:run": "until curl -s http://localhost:3000/api/v1/status > /dev/null; do sleep 1; done; vitest run"
   },
   "dependencies": {
     "next": "16.2.12",
@@ -19,6 +22,7 @@
   },
   "devDependencies": {
     "@vitest/eslint-plugin": "1.6.28",
+    "concurrently": "10.1.0",
     "eslint": "9.39.5",
     "eslint-config-next": "16.2.12",
     "eslint-config-prettier": "10.1.9",

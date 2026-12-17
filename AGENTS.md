@@ -16,7 +16,7 @@
 - `npm start`: roda o build
 - `npm run lint`: roda o ESLint
 - `npm run format`: formata o código com o Prettier
-- `npm test`: roda os testes E2E (Vitest); exige o banco (`docker compose up -d`) e o servidor de desenvolvimento rodando
+- `npm test`: sobe o banco, espera ele ficar pronto, inicia o servidor e roda os testes E2E (Vitest)
 - Hook de pre-commit (Husky + lint-staged) roda ESLint e Prettier nos arquivos em stage
 
 ## Ambiente

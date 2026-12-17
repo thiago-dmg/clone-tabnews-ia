@@ -1,7 +1,9 @@
 import database from "../../../../infra/database";
 
 export async function GET() {
-  const versionResult = await database.query("SHOW server_version;");
+  const versionResult = await database.query(
+    "SELECT split_part(current_setting('server_version'), ' ', 1) AS server_version;",
+  );
   const maxConnectionsResult = await database.query("SHOW max_connections;");
   const openedConnectionsResult = await database.query({
     text: "SELECT count(*)::int FROM pg_stat_activity WHERE datname = $1;",
@@ -12,7 +14,7 @@ export async function GET() {
     updated_at: new Date().toISOString(),
     dependencies: {
       database: {
-        version: "16.0",
+        version: "18.0",
         max_connections: Number(maxConnectionsResult.rows[0].max_connections),
         opened_connections: openedConnectionsResult.rows[0].count,
       },
