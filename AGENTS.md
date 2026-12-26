@@ -27,7 +27,9 @@
 
 - Fazer sempre o mais simples possível, com o mínimo de código necessário
 - Seguir as convenções modernas do Next.js
-- Só fazer commit e push quando for pedido; os commits vão direto na `main`
+- Só fazer commit e push quando for pedido
+- Seguir o GitHub Flow: criar a branch a partir da `main` atualizada (`git switch main && git pull`), abrir PR e fazer o merge com o CI passando
+- Depois do merge, apagar a branch local e a remota
 - Mensagens de commit em português
 
 ## Testes
