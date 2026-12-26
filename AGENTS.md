@@ -7,7 +7,7 @@
 - Versões fixas (`--save-exact`)
 - JavaScript puro: sem TypeScript, sem `next.config.js`
 - ESLint com `eslint-config-next/core-web-vitals` (`eslint.config.mjs`)
-- Node 24
+- Node 26 (`engines` do `package.json` e `.nvmrc`)
 
 ## Comandos
 
