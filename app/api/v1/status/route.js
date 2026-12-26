@@ -1,7 +1,5 @@
 import database from "../../../../infra/database";
 
-const variavelNaoUsada = 1;
-
 export async function GET() {
   const versionResult = await database.query(
     "SELECT split_part(current_setting('server_version'), ' ', 1) AS server_version;",
